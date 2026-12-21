@@ -16,7 +16,7 @@ Ao utilizar o framework RKO em estudos acadêmicos, cite:
 ## Contribuições e Arquivos Alterados neste Trabalho
 * `[./problems/prb.cpp]`: implementação do decodificador e das heurísticas construtivas adaptadas (LS, RI, ENAR-1p e MinMax) para o PRBH restrito.
 * `[prbh1.cpp, prbh2.cpp, prbh3.cpp, prbh4.cpp, prbss.cpp]`: variantes do decodificador para excluir uma heurística ou desativar as pilhas subótimas.
-* `verify.cpp, verify2.cpp, verify3.cpp`: verificadores das soluções produzidas pelo RKO.
-* `wilcoxon_mh_gurobi.py, teste_wilcoxon.py, ociosa_teste.py, heat_map.py, graph.py`: geradores de gráficos e testes estatísticos.
-* * `Arquivos dentro da pasta ./resultados/solucoes`: dados brutos das execuções.
-* `Arquivos dentro da pasta ./resultados/csv`: dados organizados em tabela.
+* `[verify.cpp, verify2.cpp, verify3.cpp]`: verificadores das soluções produzidas pelo RKO.
+* `[wilcoxon_mh_gurobi.py, teste_wilcoxon.py, ociosa_teste.py, heat_map.py, graph.py]`: geradores de gráficos e testes estatísticos.
+* `[Arquivos dentro da pasta ./resultados/solucoes]`: dados brutos das execuções.
+* `[Arquivos dentro da pasta ./resultados/csv]`: dados organizados em tabela.
