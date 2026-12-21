@@ -1,4 +1,4 @@
-instancia,media_best_time,exec1,exec2,exec3,exec4,exec5,exec6,exec7,exec8,exec9,exec10,gurobi/HC,gurobi_time,LS,RI,ENAR,MinMax,best RKO,average RKO,average DP,gap,media_best_time,,,,,,,,
+instancia,media_best_time,exec1,exec2,exec3,exec4,exec5,exec6,exec7,exec8,exec9,exec10,gurobi/HC,gurobi_time,LS,RI,ENAR,MinMax,melhor RKO,media RKO,media DP,gap,media_best_time,,,,,,,,
 inst-03s-10b-03b-01p-1,0,5,5,5,5,5,5,5,5,5,5,4,0.13,5,5,5,5,5,5,0,25,0,,,,,,,,
 inst-03s-10b-03b-01p-2,0,5,5,5,5,5,5,5,5,5,5,5,0.04,6,5,5,5,5,5,0,0,0,,,,,,,,
 inst-03s-10b-03b-02p-3,0.002,5,5,5,5,5,5,5,5,5,5,5,0.07,6,5,5,5,5,5,0,0,0.002,,,,,,,,
