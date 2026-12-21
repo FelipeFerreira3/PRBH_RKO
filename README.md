@@ -18,3 +18,5 @@ Ao utilizar o framework RKO em estudos acadêmicos, cite:
 * `[prbh1.cpp, prbh2.cpp, prbh3.cpp, prbh4.cpp, prbss.cpp]`: variantes do decodificador para excluir uma heurística ou desativar as pilhas subótimas.
 * `verify.cpp, verify2.cpp, verify3.cpp`: verificadores das soluções produzidas pelo RKO.
 * `wilcoxon_mh_gurobi.py, teste_wilcoxon.py, ociosa_teste.py, heat_map.py, graph.py`: geradores de gráficos e testes estatísticos.
+* * `Arquivos dentro da pasta ./resultados/solucoes`: dados brutos das execuções.
+* `Arquivos dentro da pasta ./resultados/csv`: dados organizados em tabela.
