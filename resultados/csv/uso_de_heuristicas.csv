@@ -1,4 +1,4 @@
-instancia,alg1,alg2,alg3,alg4,chaves_ociosas,alg1%,alg2%,alg3%,alg4%,chaves_ociosas%,total%,average alg1%,average alg2%,average alg3%,average alg4%,average chaves_ociosas%,sum average
+instancia,LS,RI,ENAR-1p,MinMax,chaves_ociosas,LS%,RI%,ENAR-1p%,MinMax%,chaves_ociosas%,total%,media LS%,media RI%,media ENAR-1p%,media MinMax%,media chaves_ociosas%,soma media
 inst-03s-10b-03b-01p-1,17,11,12,10,0,0.34,0.22,0.24,0.2,0,1,0.265428571428571,0.2115,0.290571428571429,0.2325,0.0533333333333333,1
 inst-03s-10b-03b-01p-2,10,13,17,10,10,0.2,0.26,0.34,0.2,0.166666666666667,1,,,,,,
 inst-03s-10b-03b-02p-3,15,8,17,10,10,0.3,0.16,0.34,0.2,0.166666666666667,1,,,,,,
