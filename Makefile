@@ -17,7 +17,7 @@ all: build
 
 build:
 	@mkdir -p $(BUILD_DIR)
-	cd $(BUILD_DIR) && cmake .. && cmake --build .
+	cd $(BUILD_DIR) && cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 .. && cmake --build .
 
 run: 
 	cd $(BUILD_DIR) && cmake .. && cmake --build .
@@ -45,7 +45,7 @@ plugin:
 	$(eval OUT_NAME := $(if $(OUT),$(OUT),$(PROB)))
 	@mkdir -p $(PLUGIN_DIR)
 	@echo "[Plugin] Compilando ./$(PROB_DIR)/$(PROB).cpp -> $(OUT_NAME).so"
-	$(CXX) $(CXXFLAGS) $(INCLUDES) ./$(PROB_DIR)/$(PROB).cpp -o ./$(PLUGIN_DIR)/$(OUT_NAME).so
+	$(CXX) -std=c++17 $(CXXFLAGS) -shared -fPIC -fopenmp $(INCLUDES) ./$(PROB_DIR)/$(PROB).cpp -o ./$(PLUGIN_DIR)/$(OUT_NAME).so
 	@echo "[Sucesso] Plugin disponivel em: ./$(PLUGIN_DIR)/$(OUT_NAME).so"
 
 

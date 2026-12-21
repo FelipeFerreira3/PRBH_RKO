@@ -33,7 +33,7 @@ namespace rkolib::core {
     TSol Blending(TSol &s1, TSol &s2, double factor, const int n);
     
     void NelderMeadSearch(TSol &x1, rkolib::RkoSolver &solver);
-
+    
     void SwapLS(TSol &s, rkolib::RkoSolver &solver, const int &strategy, std::vector<int> &RKorder);
     void InvertLS(TSol &s, rkolib::RkoSolver &solver, const int &strategy, std::vector<int> &RKorder);
     void FareyLS(TSol &s, rkolib::RkoSolver &solver, const int &strategy, std::vector<int> &RKorder);

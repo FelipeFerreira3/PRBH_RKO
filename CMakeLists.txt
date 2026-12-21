@@ -104,3 +104,4 @@ target_include_directories(kpproblem PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include
 
 # Remove o prefixo 'lib' no Linux (gera kpproblem.so)
 set_target_properties(kpproblem PROPERTIES PREFIX "")
+target_link_options(rkosolver PRIVATE -rdynamic)

@@ -458,8 +458,8 @@ void RkoSolver::updateStatistics(const core::TSol &runSolution,
     // 2. Correção da precisão do tempo
     // Se a struct TSol registrou o momento exato do "achado" (best_time), usamos ele.
     // Caso contrário, fazemos o fallback para o tempo total da rodada.
-    if (validRunSol.best_time > 0.0) {
-        bestTime_ = validRunSol.best_time; 
+    if (validRunSol.best_time > startTime) {
+        bestTime_ = validRunSol.best_time - startTime; 
     } else {
         bestTime_ = runTime;
     }

@@ -1,22 +1,24 @@
-#include <fstream>
-#include <sstream>
-#include <iostream>
-#include <vector>
 #include <algorithm>
+#include <fstream>
+#include <iostream>
+#include <limits>
+#include <sstream>
 #include <stdexcept>
+#include <string>
+#include <vector>
 #include <cmath>
 
 #include "rkolib/core/problem.hpp"
 
-class VrpFairnessProblem : public rkolib::core::IProblem {
+class TemplateProblem : public rkolib::core::IProblem {
 private:
     int numNodes;     // Depósito + Clientes
     int numVehicles;  // Quantidade de Motoristas (Stakeholders)
     std::vector<std::vector<double>> distMatrix;
 
 public:
-    VrpFairnessProblem() : numNodes(0), numVehicles(0) {}
-    ~VrpFairnessProblem() override = default;
+    TemplateProblem() : numNodes(0), numVehicles(0) {}
+    ~TemplateProblem() override = default;
 
     void load(const std::string &name) override {
         std::ifstream file(name);
@@ -90,4 +92,4 @@ public:
     int getNumObjectives() const override { return numVehicles; }
 };
 
-REGISTER_RKO_PROBLEM(VrpFairnessProblem)
+REGISTER_RKO_PROBLEM(TemplateProblem)
